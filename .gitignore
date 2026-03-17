@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.claude/
+*.npy
+*.egg-info/
+.DS_Store

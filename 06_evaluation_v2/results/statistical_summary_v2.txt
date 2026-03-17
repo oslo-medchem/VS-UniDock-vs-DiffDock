@@ -1,0 +1,10 @@
+=== Statistical Analysis Summary — VS Benchmark v2 ===
+Generated: 2026-03-09
+Protocols: ['unidock_naive', 'unidock_skill', 'diffdock_naive', 'diffdock_skill']
+Bootstrap iterations: 10000
+Permutation iterations: 10000
+
+diffdock_naive: AUC=0.5384 (95% BCa CI: [0.5200, 0.5571]) permutation p=0.0001
+diffdock_skill: AUC=0.5639 (95% BCa CI: [0.5419, 0.5856]) permutation p=0.0000
+unidock_naive: AUC=0.7014 (95% BCa CI: [0.6825, 0.7189]) permutation p=0.0000
+unidock_skill: AUC=0.7333 (95% BCa CI: [0.7132, 0.7517]) permutation p=0.0000

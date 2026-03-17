@@ -1,0 +1,20 @@
+{
+  "Vina": {
+    "naive_rmsd": 0.22,
+    "skill_rmsd": 0.39,
+    "naive_time_s": 4.6,
+    "skill_time_s": 8.8
+  },
+  "Uni-Dock": {
+    "naive_rmsd": 5.177,
+    "skill_rmsd": 5.682,
+    "naive_time_s": 36.8,
+    "skill_time_s": 36.7
+  },
+  "DiffDock": {
+    "naive_rmsd": 23.445210027538348,
+    "skill_rmsd": 28.6730287482049,
+    "naive_confidence": -0.86,
+    "skill_confidence": -0.92
+  }
+}
